@@ -1,0 +1,58 @@
+# IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.settings/
+.project
+.classpath
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.bak
+
+# Gradle
+build/
+.gradle/
+
+# 编译class
+*.class
+
+# 日志
+*.log
+*.log.*
+logs/
+
+# 配置敏感文件
+application-dev.yml
+application-dev.yaml
+application-local.yml
+application-local.yaml
+bootstrap-local.yml
+bootstrap-local.yaml
+application.yml
+application.yaml
+*.env
+
+# 数据库
+*.sql.bak
+
+# 临时文件
+*.tmp
+*.temp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# vscode
+.vscode/*
+!.vscode/settings.json
+
+# docker
+docker-data/

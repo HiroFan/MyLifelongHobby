@@ -1,0 +1,2 @@
+com.hirofan.platform.common.security.SecurityAutoConfiguration
+com.hirofan.platform.common.security.context.UserContextFilter
